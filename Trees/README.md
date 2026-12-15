@@ -27,3 +27,6 @@ https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/submissions/217
 
 ### 700. Search in a Binary Search Tree
 https://leetcode.com/problems/search-in-a-binary-search-tree/submissions/2179135607
+
+### 235. Lowest Common Ancestor of a Binary Search Tree
+https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/submissions/2217546356
