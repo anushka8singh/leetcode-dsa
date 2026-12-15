@@ -30,3 +30,6 @@ https://leetcode.com/problems/search-in-a-binary-search-tree/submissions/2179135
 
 ### 235. Lowest Common Ancestor of a Binary Search Tree
 https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/submissions/2217546356
+
+### 104. Maximum Depth of Binary Tree
+https://leetcode.com/problems/maximum-depth-of-binary-tree/submissions/2217630423
