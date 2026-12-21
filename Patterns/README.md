@@ -60,3 +60,6 @@ https://leetcode.com/problems/minimum-window-substring/submissions/2177319834
 
 ### 986. Interval List Intersections
 https://leetcode.com/problems/interval-list-intersections/submissions/2182498343
+
+### 2060. Check if an Original String Exists Given Two Encoded Strings
+https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/submissions/2222089491
