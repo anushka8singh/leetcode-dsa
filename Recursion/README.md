@@ -58,3 +58,6 @@ my solution:https://leetcode.com/problems/subsets-ii/submissions/2173367250
 
 ### 216. Combination Sum III
 https://leetcode.com/problems/combination-sum-iii/submissions/2173565256
+
+### 1922. Count Good Numbers
+https://leetcode.com/problems/count-good-numbers/submissions/2222432147
