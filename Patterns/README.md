@@ -66,3 +66,6 @@ https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encod
 
 ### 3545. Minimum Deletions for At Most K Distinct Characters
 https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/submissions/2222396483
+
+### 2262. Total Appeal of A String
+https://leetcode.com/problems/total-appeal-of-a-string/submissions/2223176889
